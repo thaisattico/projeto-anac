@@ -2,7 +2,7 @@
 
 🚧 Em andamento
 
-Projeto de portfólio em análise de dados, com dados públicos da Agência Nacional da Aviação Civil (ANAC), com objetivo de gerar insights sobre cancelamentos, atrasos e ocupação de voos.
+Projeto de portfólio em análise de dados, com dados públicos da Agência Nacional da Aviação Civil (ANAC), com objetivo de gerar insights sobre cancelamentos, atrasos e ocupação de voos. Dados referentes a empresas brasileiras e estrangeiras, com origem ou destino no Brasil em 2024.
 
 --- 
 
@@ -105,3 +105,9 @@ Taxa de ocupação por empresa (taxa_ocupacao.sql)
 
 Comparativo de companhias por rota (comparativo_companhias_rota.sql) 
 - Compara a taxa de cancelamento entre empresas que operam a mesma rota (concorrência direta), filtrando rotas com volume relevante de voos.
+
+Total de voos por nacionalidade (empresas_nacionalidade.sql)
+- Contagem total de voos, quantos são de empresas brasileiras e estrangeiras e suas porcentagens (estas com números fixos de 2024).
+
+Porcentagem de voos por nacionalidade automatizada (porcentagem_nacionalidade_automatizada.sql)
+- Porcentagem de voos de empresas brasileiras e estrangeiras. (Observação: recalculada a cada execução; como a base é de 2024, o resultado não muda).
