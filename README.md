@@ -24,7 +24,7 @@ SQLite Studio
 
 ## Modelagem do banco de dados
 
-O banco de dados foi estruturado para organizar os dados dos voos e facilitar as consultas e análises. A modelagem utiliza tabelas dimensionais para armazenar informações sobre empresas aéreas, aeroportos, meses, grupos de voo e natureza da operação, relacionadas à tabela principal de voos por meio de chaves primárias e estrangeiras.
+Os dados originais da ANAC vinham em um único arquivo CSV desnormalizado. O banco de dados foi estruturado para organizar os dados dos voos e facilitar as consultas e análises. A modelagem utiliza tabelas dimensionais para armazenar informações sobre empresas aéreas, aeroportos, meses, grupos de voo e natureza da operação, relacionadas à tabela principal de voos por meio de chaves primárias e estrangeiras.
 
 <details>
   <summary>Visualizar diagrama do banco de dados</summary>
